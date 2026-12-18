@@ -2,11 +2,13 @@
 name = "rust-minecraft-proxy"
 version = "0.1.0"
 authors = ["shirokuro <46kuro212@gmail.com>", "CM8DoubleCheck <admin@doublecheck.gg>"]
-edition = "2018"
+edition = "2026"
 
+# Update By Hollowknight im will keep your name on there. 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
+bedrock = { git = "https://github.com/bedrock-crustaceans/bedrock-rs.git", features = ["full"] }
 tokio = { version = "0.2", features = ["full"] }
 log = "0.4"
 env_logger = "0.7"
